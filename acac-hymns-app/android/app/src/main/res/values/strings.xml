@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ACAC</string>
+    <string name="title_activity_main">ACAC</string>
+    <string name="package_name">com.africancatholic.acac</string>
+    <string name="custom_url_scheme">com.africancatholic.acac</string>
+</resources>
